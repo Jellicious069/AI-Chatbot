@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Private application data
+chat_history.json
+settings.json
+*.tmp
+
+# Uploaded documents
+uploads/
